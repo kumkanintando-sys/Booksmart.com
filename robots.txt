@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://booksmartcoza.vercel.app/sitemap.xml
